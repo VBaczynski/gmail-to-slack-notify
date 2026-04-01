@@ -53,7 +53,7 @@ Gmail (new email)
 
 1. Go to [script.google.com](https://script.google.com) → **New project**
 2. Name the project (e.g. `GmailSlackNotifier`)
-3. Paste the code from [`Code.gs`](./Code.gs)
+3. Paste the code from [`code.gs`](./code.gs)
 4. Replace the constants at the top of the script:
 
 ```javascript

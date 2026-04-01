@@ -46,7 +46,8 @@ function checkAndNotify() {
     const options = {
       method: 'post',
       contentType: 'application/json',
-      payload: JSON.stringify(payload)
+      payload: JSON.stringify(payload),
+      muteHttpExceptions: true
     };
 
     const response = UrlFetchApp.fetch(SLACK_WEBHOOK_URL, options);
